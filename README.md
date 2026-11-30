@@ -2,7 +2,6 @@
 
 When estimating an expected payoff, should you simulate more paths, refine the time grid, or change the estimator? This notebook compares Euler–Maruyama, Milstein and second- and third-order Richardson–Romberg extrapolation (RR2 and RR3). It studies how discretization bias, sampling variance and computational cost influence that choice.
 
-**Julien Gayraud** · Master El Karoui, Probability and Finance · Numerical probability course taught by Gilles Pagès  
 [Open the notebook (in French)](Monte-Carlo-CIR.ipynb)
 
 ## Experiments
@@ -33,7 +32,3 @@ python -m jupyterlab Monte-Carlo-CIR.ipynb
 ```
 
 Select the Python kernel for that environment and run the cells in order. The notebook generates its simulated data and includes the random seeds.
-
-## Résumé en français
-
-Ce nanoprojet du cours de probabilités numériques de Gilles Pagès étudie le choix d’un estimateur de Monte Carlo pour une espérance terminale. Une première diffusion à solution explicite permet de mesurer le biais dans un cadre régulier. Le modèle CIR permet ensuite d’étudier ce qui change avec une volatilité en racine carrée et un payoff de type call. Sur la grille grossière testée, l’extrapolation de Richardson–Romberg réduit nettement l’erreur. Sur la grille fine, la variance d’échantillonnage limite le gain de précision.
